@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vérifier le délai d’un ticket | Zion Tech Group</title>
+<meta name="description" content="Comparez le temps écoulé au délai convenu en tenant compte de la file d’attente.">
+<link rel="canonical" href="https://ziontechgroup.com/sla-forecast-guardian/fr/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/sla-forecast-guardian/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/sla-forecast-guardian/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/sla-forecast-guardian/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/sla-forecast-guardian/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/sla-forecast-guardian/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/sla-forecast-guardian/">
+<link rel="stylesheet" href="/sla-forecast-guardian/planner.css">
+<script defer src="/sla-forecast-guardian/planner.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><div class="wrap top"><a class="brand" href="/fr/">Zion Tech Group</a>
+<nav aria-label="Annuaire du réseau"><a href="/zion-app-network/projects-fr.html#p-sla-forecast-guardian">Trouver une application par tâche</a>
+<a href="/fr/discovery/#dq">Discovery gratuit</a></nav></div>
+<nav class="wrap languages" aria-label="Langue"><a href="/sla-forecast-guardian/" lang="en" hreflang="en">English</a><a href="/sla-forecast-guardian/pt/" lang="pt-BR" hreflang="pt-BR">Português</a><a href="/sla-forecast-guardian/es/" lang="es" hreflang="es">Español</a><a href="/sla-forecast-guardian/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="/sla-forecast-guardian/de/" lang="de" hreflang="de">Deutsch</a></nav></header>
+<main id="main" class="wrap" tabindex="-1">
+<p class="eyebrow">Planification informatique</p><h1>Vérifier le délai d’un ticket</h1><p class="lead">Comparez le temps écoulé au délai convenu en tenant compte de la file d’attente.</p>
+<div class="desk">
+<form hidden novalidate data-tool="sla" data-text="{&quot;messages&quot;: [&quot;Faible. Fixez la prochaine vérification.&quot;, &quot;Moyenne. Vérifiez l’avancement avec la personne chargée du ticket.&quot;, &quot;Élevée. Examinez le besoin d’escalade avec le responsable du service.&quot;, &quot;Délai atteint. Vérifiez l’heure de clôture enregistrée.&quot;, &quot;Heures restantes&quot;], &quot;label&quot;: &quot;Indice de priorité&quot;, &quot;error&quot;: &quot;Vérifiez le champ en surbrillance et les limites indiquées.&quot;, &quot;points&quot;: &quot;points&quot;}">
+<div class="inputs"><label><span>Délai convenu (h)</span><input id="v0" type="number" required step="any" min="0.01" max="100000" value="8" inputmode="decimal"><small>0.01 – 100000</small></label>
+<label><span>Temps écoulé (h)</span><input id="v1" type="number" required step="any" min="0" max="100000" value="5" inputmode="decimal"><small>0 – 100000</small></label>
+<label><span>Tickets en attente</span><input id="v2" type="number" required step="1" min="0" max="1000000" value="20" inputmode="numeric"><small>0 – 1000000</small></label></div>
+<div class="actions"><button type="submit">Calculer</button>
+<button id="demo" type="button">Essayer l’exemple</button>
+<button type="reset">Réinitialiser</button></div>
+<p class="error" role="alert"></p>
+<section id="result" tabindex="-1" aria-label="Résultat" aria-live="polite" aria-atomic="true"></section>
+<small>Les données restent dans cet onglet. L’exemple utilise des valeurs fictives.</small></form>
+<noscript>Activez JavaScript pour calculer. L’exemple reste lisible ci-dessous.</noscript>
+<aside id="task-example"><h2>Exemple pratique</h2><p>Cinq des huit heures se sont écoulées. Avec 20 tickets en attente, l’indice atteint 58. Il reste trois heures pour confirmer qui prend la suite.</p>
+<h2>Mode de calcul</h2><p>Multipliez par 60 la fraction du délai écoulée et ajoutez le nombre de tickets en attente. L’indice arrondi est plafonné à 99. Il aide au tri sans estimer de probabilité ni envoyer d’alerte. Respectez les horaires du contrat.</p></aside></div>
+<section class="more"><h2>Outils associés</h2><nav><a href="/ai-infrastructure-monitor/fr/">Évaluer un pic de processeur <span aria-hidden="true">→</span></a><a href="/ai-capacity-planner/fr/">Planifier la capacité informatique <span aria-hidden="true">→</span></a><a href="/managed-it-health-check/fr/">Évaluer le support informatique <span aria-hidden="true">→</span></a><a href="/website-carbon-estimator/fr/">Estimer les émissions d’une page <span aria-hidden="true">→</span></a><a href="/zion-context-window-planner/fr/">Répartir la fenêtre de contexte <span aria-hidden="true">→</span></a></nav></section>
+</main>
+<footer class="wrap"><a href="/zion-app-network/projects-fr.html#p-sla-forecast-guardian">Trouver une application par tâche</a>
+<a href="https://github.com/Zion-support/sla-forecast-guardian" hreflang="en">Voir le code source</a></footer>
+</body></html>
